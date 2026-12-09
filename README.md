@@ -137,3 +137,12 @@ python tests/evaluation_suite.py
 1. **Intermediate Representation (IR) Compiler**: The LLM never writes raw DSL directly. It outputs structured JSON that is compiled by a deterministic engine against an allowed whitelist.
 2. **Untrusted Data Isolation**: All retrieved log content is passed in strictly delimited `[UNTRUSTED LOG DATA]` blocks to prevent prompt injection from malicious logs.
 3. **Evidence Grounding**: Findings must be linked to specific retrieved log IDs before appearing in reports.
+
+---
+
+ ## UI ScreenShots
+
+![alt text](<Screenshot 2026-12-03 073912.png>)
+![alt text](<Screenshot 2026-12-03 074046.png>)
+![alt text](<Screenshot 2026-12-03 074118.png>)
+![alt text](<Screenshot 2026-12-03 074207.png>)
